@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="n8n-nodes-nano-banana-3 by BeatAPI" width="100%" />
+</p>
+
 # n8n-nodes-nano-banana-3 — Nano Banana 3 / Nano Banana 3.0 n8n Community Node (by BeatAPI)
 
 [![CI](https://github.com/BeatAPI/n8n-nodes-nano-banana-3/actions/workflows/ci.yml/badge.svg)](https://github.com/BeatAPI/n8n-nodes-nano-banana-3/actions/workflows/ci.yml)
@@ -22,7 +26,7 @@ flowchart LR
   B -->|"Optional local media"| C["POST /v1/files"]
   C -->|"Public HTTPS URL"| B
   B -->|"Idempotency-Key + model=nano-banana-2.1"| D["POST /v1/images/tasks"]
-  D -->|"task_id"| E["Poll GET /v1/tasks/{id}"]
+  D -->|"task_id"| E["Poll GET /v1/tasks/{id} or Webhook"]
   E -->|"succeeded"| F["PNG / JPEG Image URL + Usage Receipt"]
   E -->|"failed / moderated"| G["100% Automatic Refund"]
 ```
@@ -61,6 +65,22 @@ npm install /path/to/n8n-nodes-nano-banana-3
 ## Ready-to-Import n8n Workflow
 
 Import [`workflows/quickstart-workflow.json`](workflows/quickstart-workflow.json) directly inside n8n (**Workflows → Import from File**), select your **BeatAPI API** credential, and click **Execute Workflow**.
+
+## Production Prompt & Workflow Cookbook (Nano Banana 2.1 & Pro)
+
+Live `nano-banana-2.1` delivers **$0.016/image at 1K** and supports up to **14 simultaneous reference images**, making it ideal for e-commerce pipelines and multi-asset brand systems:
+
+### Recipe 1: 14-Reference E-Commerce Catalog Consistency
+- Pass product angles + texture swatches + moodboard shots in `images: [url1, url2, ...]`:
+  > *"Place the brushed aluminum espresso grinder from the first three reference images onto the warm oak kitchen counter from image 4, keeping the engraved logo crisp and adding soft 45-degree morning window shadows."*
+- Recommended tier: `model: "nano-banana-2.1"`, `resolution: "2K"`, `output_format: "png"` (**$0.018/image**).
+
+### Recipe 2: Typography-Heavy 4K Key Visuals (`nano-banana-pro`)
+- When rendering posters, packaging labels, or UI mockups with exact headlines, switch to `model: "nano-banana-pro"`, `resolution: "4K"` (**$0.044/image**):
+  > *"Swiss modernist exhibition poster on textured off-white cotton paper. Bold Helvetica headline reading 'AUTUMN ACOUSTICS 2026', cobalt geometric wave motif below, crisp micro-printed dates in lower left."*
+
+### Recipe 3: High-Throughput 1K Exploration → 4K Production
+- Generate 10 layout candidates at `1K` (**$0.16 total**), pick the strongest composition, and re-render or edit at `4K` (**$0.035**).
 
 ## Why Use BeatAPI for Nano Banana 3?
 
