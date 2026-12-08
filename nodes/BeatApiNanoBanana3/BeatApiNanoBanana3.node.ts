@@ -9,7 +9,7 @@ export class BeatApiNanoBanana3 implements INodeType {
     group: ['transform'],
     version: 1,
     subtitle: '={{$parameter["operation"]}}',
-    description: "Nano Banana 3 watchlist integration running today on BeatAPI live Nano Banana 2.1 & Pro (1K–4K generation and 14-image editing from $0.016/img).",
+    description: "Nano Banana 3.0 API coming soon on BeatAPI (8K, transparent PNG, layered SVG, masked edits in SDK 3.8.0); runs today on live Nano Banana 2.1 & Pro from $0.016/img.",
     defaults: { name: 'BeatAPI Nano Banana 3' },
     inputs: ['main'],
     outputs: ['main'],
