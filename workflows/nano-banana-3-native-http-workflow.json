@@ -33,7 +33,7 @@
             },
             {
               "name": "BEATAPI_MODEL",
-              "value": "nano-banana-2.1",
+              "value": "nano-banana-3-beta",
               "type": "string",
               "id": "387e5466-bd1a-4870-9785-9e7305d136bd"
             },
