@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-nano-banana-3",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "Nano Banana 3 n8n community node and HTTP workflow for image generation, cutouts and upscaling.",
   "keywords": [
     "nano-banana-3",
